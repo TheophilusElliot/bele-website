@@ -1,0 +1,7 @@
+<section class="page-hero{% if hero_class %} {{ hero_class }}{% endif %}">
+  <div class="page-hero__inner">
+    <span class="section-kicker">{{ kicker }}</span>
+    <h1>{{ title }}</h1>
+    {% if lede %}<p class="page-hero__lede">{{ lede }}</p>{% endif %}
+  </div>
+</section>
